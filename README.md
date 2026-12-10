@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iiit-bangalore-resume-template?ref=github)
 
-![IIIT Bangalore Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1f-313a-7208-b932-f648489bae9f/1796813258423.webp)
+![IIIT Bangalore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1f-313a-7208-b932-f648489bae9f/1796813258423.webp)
 
 [Download the sample PDF](iiit-bangalore-resume-template.pdf)
 
